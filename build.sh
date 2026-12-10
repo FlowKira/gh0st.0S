@@ -83,9 +83,8 @@ find . -print0 | cpio --null -o --format=newc | gzip -9 > "$ISO/boot/initramfs.g
 
 # Kernel
 
-cp "$BUILD/linux-7.3.8/arch/x86/boot/bzImage" \
+cp "$BUILD/linux-6.12.121/arch/x86/boot/bzImage" \
 "$ISO/boot/vmlinuz"
-
 # GRUB
 
 cat > "$ISO/boot/grub/grub.cfg" <<'EOF'
