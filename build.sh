@@ -12,10 +12,11 @@ cd "$BUILD"
 
 # Linux kernel
 
-wget -c https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz
-tar -xf linux-7.3.8.tar.xz
+wget -c https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.121.tar.xz
 
-cd linux-7.3.8
+tar -xf linux-6.12.121.tar.xz
+
+cd linux-6.12.121
 
 make defconfig
 make -j"$(nproc)"
