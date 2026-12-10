@@ -4,7 +4,7 @@ echo "install gh0st.0s with the linux kernel"
 mkdir -p ~/gh0st0s-build
 cd ~/gh0st0s-build
 
-wget https://kernel.org
+wget https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz
 
 tar -xvf linux-7.3.8.tar.xz
 cd linux-7.3.8
